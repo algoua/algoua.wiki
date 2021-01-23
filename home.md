@@ -1,3 +1,3 @@
 ## Джерела
 
-* [e-maxx](source_emaxx)
+* [Статті e-maxx](source_emaxx)
