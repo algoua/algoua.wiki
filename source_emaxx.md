@@ -7,7 +7,7 @@
 - [x] [Функція Ейлера](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/euler_function.md)
 - [x] [Бінарне піднесення в степінь за O(log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/binary_pow.md)
 - [x] [Алгоритм Евкліда знаходження НСД (найбільшого спільного дільника)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/euclid_algorithm.md)
-- [x] [Решето Ератосфена](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/eratosthenes_sieve.md)
+- [ ] [Решето Ератосфена](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/eratosthenes_sieve.md)
 - [ ] [Розширений алгоритм Евкліда](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/extended_euclid_algorithm.md)
 - [ ] [Числа Фібоначі та їх швидке обчислення](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/fibonacci_numbers.md)
 - [ ] [Обернений елемент в кільці за модулем](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/reverse_element.md)
