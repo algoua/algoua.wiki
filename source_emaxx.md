@@ -1,4 +1,3 @@
-
 # Статті e-maxx
 
 ## Алгебра
@@ -50,21 +49,21 @@
 
 ### найкоротші шляхи з однієї вершини
 
-- [ ] [Алгоритм Дейкстри знаходження найкоротших шляхів від заданої вершини до всіх інших вершин за O(N<sup>2</sup> + M)](page/dijkstra.md)
-- [ ] [Алгоритм Дейкстри для розрідженого графу знаходження найкоротших шляхів від заданої вершини до всіх інших вершин за O(M log N)](page/dijkstra_sparse.md)
+- [ ] [Алгоритм Дейкстри знаходження найкоротших шляхів від заданої вершини до всіх інших вершин за O(N<sup>2</sup> + M)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/dijkstra.md)
+- [ ] [Алгоритм Дейкстри для розрідженого графу знаходження найкоротших шляхів від заданої вершини до всіх інших вершин за O(M log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/dijkstra_sparse.md)
 - [ ] [Алгоритм Форда-Беллмана знаходження найкоротших шляхів від заданої вершини до всіх інших вершин за O(N M)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/ford_bellman.md)
 - [ ] [Алгоритм Левіта знаходження найкоротших шляхів від заданої вершини до всіх інших вершин за O(N M)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/levit_algorithm.md)
 
 ### найкоротші шляхи між усіма парами вершин
 
-- [ ] [Знаходження найкоротших шляхів між усіма парами вершин графа методом Флойда-Уоршелла за O(N<sup>3</sup>)](page/floyd_warshall_algorithm.md)
-- [ ] [Підрахунок кількості шляхів фіксованої довжини між усіма парами вершин, знаходження найкоротших шляхів фіксованої довжини за O(N<sup>3</sup> log K)](page/fixed_length_paths.md)
+- [ ] [Знаходження найкоротших шляхів між усіма парами вершин графа методом Флойда-Уоршелла за O(N<sup>3</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/floyd_warshall_algorithm.md)
+- [ ] [Підрахунок кількості шляхів фіксованої довжини між усіма парами вершин, знаходження найкоротших шляхів фіксованої довжини за O(N<sup>3</sup> log K)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/fixed_length_paths.md)
 
 ### мінімальний каркас
 
 - [ ] [Мінімальна каркасне дерево. Алгоритм Прима за O(N<sup>2</sup>) і за O(M log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/mst_prim.md)
 - [ ] [Мінімальна каркасне дерево. Алгоритм Крускала за O(M log N + N<sup>2</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/mst_kruskal.md)
-- [ ] [Мінімальна каркасне дерево. Алгоритм Крускала зі структурою даних 'система множин, що не перетинаються' за O(M log N)](page/mst_kruskal_with_dsu.md)
+- [ ] [Мінімальна каркасне дерево. Алгоритм Крускала зі структурою даних 'система множин, що не перетинаються' за O(M log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/mst_kruskal_with_dsu.md)
 - [ ] [Матрична теорема Кірхгофа. Знаходження кількості каркасних дерев за O(N<sup>3</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/kirchhoff_theorem.md)
 - [ ] [Код Прюфера. Формула Келі. Кількість способів зробити граф зв'язним](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/prufer_code_cayley_formula.md)
 
@@ -84,7 +83,7 @@
 
 ### потоки і пов'язані з ними задачі
 
-- [ ] [Алгоритм Едмондса-Карпа знаходження максимального потоку за O(N M<sup>2</sup>)](page/edmonds_karp.md)
+- [ ] [Алгоритм Едмондса-Карпа знаходження максимального потоку за O(N M<sup>2</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/edmonds_karp.md)
 - [ ] [Метод проштовхування preflow для знаходження максимального потоку за O(N<sup>4</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/preflow_push.md)
 - [ ] [Модифікація методу проштовхування preflow за O(N<sup>3</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/preflow_push_faster.md)
 - [ ] [Потік з обмеженнями](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/flow_with_limits.md)
@@ -92,7 +91,7 @@
 - [ ] [Задача про призначення. Рішення з допомогою min-cost-flow за O(N<sup>5</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/assignment_mincostflow.md)
 - [ ] [Задача про призначення. Угорський алгоритм (алгоритм Куна) за O(N<sup>3</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/assignment_hungary.md)
 - [ ] [Знаходження мінімального розрізу алгоритмом Штор-Вагнера за O(N<sup>3</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/stoer_wagner_mincut.md)
-- [ ] [Потік мінімальної вартості, циркуляція мінімальної вартості. Алгоритм видалення циклів негативної ваги](page/min_cost_flow_negative_cycles.md)
+- [ ] [Потік мінімальної вартості, циркуляція мінімальної вартості. Алгоритм видалення циклів негативної ваги](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/min_cost_flow_negative_cycles.md)
 - [ ] [Алгоритм Дініца знаходження максимального потоку](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/dinic.md)
 
 ### паросполука і пов'язані з ними задачі
@@ -108,7 +107,7 @@
 
 - [ ] [Реберна зв'язність. Властивості та знаходження](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/rib_connectivity.md)
 - [ ] [Вершинна зв'язність. Властивості та знаходження](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/vertex_connectivity.md)
-- [ ] [Побудова графа із зазначеними величинами вершинної та реберної зв'язності і найменшою із степеней вершин](page/connectivity_back_problem.md)
+- [ ] [Побудова графа із зазначеними величинами вершинної та реберної зв'язності і найменшою із степеней вершин](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/connectivity_back_problem.md)
 
 ### зворотні задачі
 
@@ -143,9 +142,9 @@
 - [ ] [Побудова опуклої оболонки алгоритмом Грехема-Ендрю за O(N log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/convex_hull_graham.md)
 - [ ] [Знаходження площі об'єднання трикутників. Метод вертикальної декомпозиції](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/triangles_union.md)
 - [ ] [Перевірка точки на належність опуклому багатокутнику за O(log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/pt_in_polygon.md)
-- [ ] [Знаходження вписаного кола в опуклому багатокутнику за допомогою тернарного пошуку за O(N log<sup>2</sup> C)](page/inscribed_circle_ternary.md)
+- [ ] [Знаходження вписаного кола в опуклому багатокутнику за допомогою тернарного пошуку за O(N log<sup>2</sup> C)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/inscribed_circle_ternary.md)
 - [ ] [Знаходження вписаного кола в опуклому багатокутнику методом стиснення сторін за O(N log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/inscribed_circle.md)
-- [ ] [Діаграма Вороного у двовимірному випадку, її властивості, застосування. Найпростіший алгоритм побудови за O(N<sup>4</sup>)](page/voronoi_diagram_2d_n4.md)
+- [ ] [Діаграма Вороного у двовимірному випадку, її властивості, застосування. Найпростіший алгоритм побудови за O(N<sup>4</sup>)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/voronoi_diagram_2d_n4.md)
 - [ ] [Знаходження всіх граней та зовнішню грань планарного графа за O(N log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/facets.md)
 - [ ] [Знаходження пари найближчих точок алгоритмом "розділяй та володій" за O(N log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/nearest_points.md)
 - [ ] [Перетворення геометричної інверсії](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/geometric_inversion.md)
@@ -162,7 +161,7 @@
 - [ ] [Суфіксний масив. Побудова за O(N log N) та застосування](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/suffix_array.md)
 - [ ] [Суфіксний автомат. Побудова за O(N) та застосування](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/suffix_automata.md)
 - [ ] [Знаходження всіх підпаліндромів за O(N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/palindromes_count.md)
-- [ ] [Декомпозиція Ліндона. Алгоритм Дюваля. Знаходження найменшого циклічного зсуву за O(N) часу та O(1) пам'яті](page/duval_algorithm.md)
+- [ ] [Декомпозиція Ліндона. Алгоритм Дюваля. Знаходження найменшого циклічного зсуву за O(N) часу та O(1) пам'яті](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/duval_algorithm.md)
 - [ ] [Алгоритм Ахо-Корасик](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/aho_corasick.md)
 - [ ] [Суфіксне дерево. Алгоритм Уконена](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/ukkonen.md)
 - [ ] [Пошук всіх тандемних повторів в стрічках алгоритмом Мейн-Лоренца ("розділяй та володій") за O(N log N)](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/string_tandems.md)
@@ -207,7 +206,7 @@
 - [ ] [Намиста](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/necklace_colouring.md)
 - [ ] [Розміщення слонів на шаховій дошці](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/bishops_arrangement.md)
 - [ ] [Правильні дужкові послідовності. Знаходження лексикографічно наступну, K-у, визначення номера](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/bracket_sequences.md)
-- [ ] [Кількість помічених графів, зв'язаних помічених графів, помічених графів з K компонентами зв'язності](page/counting_connected_graphs.md)
+- [ ] [Кількість помічених графів, зв'язаних помічених графів, помічених графів з K компонентами зв'язності](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/counting_connected_graphs.md)
 - [ ] [Генерація сполучень з N елементів](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/generating_combinations.md)
 - [ ] [Лема Бернсайда. Теорема Пойа](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/burnside_polya.md)
 - [ ] [Принцип включень-виключень](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/inclusion_exclusion_principle.md)
