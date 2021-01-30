@@ -36,7 +36,7 @@
 ### прості алгоритми
 
 - [x] [Пошук в ширину](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/bfs.md)
-- [ ] [Пошук в глибину](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/dfs.md)
+- [x] [Пошук в глибину](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/dfs.md)
 - [ ] [Топологічне сортування](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/topological_sort.md)
 - [ ] [Пошук компонент зв'язності](https://github.com/algoua/algorithms/blob/emaxx_raw/formatted_md/translated/connected_components.md)
 
