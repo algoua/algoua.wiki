@@ -37,7 +37,7 @@
 
 - [x] [Пошук в ширину](https://github.com/algoua/algoua/blob/emaxx_raw/formatted_md/translated/bfs.md)
 - [x] [Пошук в глибину](https://github.com/algoua/algoua/blob/emaxx_raw/formatted_md/translated/dfs.md)
-- [ ] [Топологічне сортування](https://github.com/algoua/algoua/blob/emaxx_raw/formatted_md/translated/topological_sort.md)
+- [x] [Топологічне сортування](https://github.com/algoua/algoua/blob/emaxx_raw/formatted_md/translated/topological_sort.md)
 - [ ] [Пошук компонент зв'язності](https://github.com/algoua/algoua/blob/emaxx_raw/formatted_md/translated/connected_components.md)
 
 ### компоненти сильної зв'язності, мости і т.д.
