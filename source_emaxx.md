@@ -124,7 +124,7 @@
 
 ### прості алгоритми
 
-- [ ] [Довжина об'єднання відрізків на прямій за O(N log N)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/length_of_segments_union.md)
+- [x] [Довжина об'єднання відрізків на прямій за O(N log N)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/length_of_segments_union.md)
 - [ ] [Знакова площа трикутника і предикат 'За годинниковою стрілкою'](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/oriented_area.md)
 - [ ] [Перевірка двох відрізків на перетин](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/segments_intersection_checking.md)
 - [ ] [Знаходження рівняння прямої для відрізку](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/segment_to_line.md)
