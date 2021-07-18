@@ -62,8 +62,8 @@
 ### мінімальний каркас
 
 - [ ] [Мінімальна каркасне дерево. Алгоритм Прима за O(N<sup>2</sup>) і за O(M log N)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/mst_prim.md)
-- [ ] [Мінімальна каркасне дерево. Алгоритм Крускала за O(M log N + N<sup>2</sup>)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/mst_kruskal.md)
-- [ ] [Мінімальна каркасне дерево. Алгоритм Крускала зі структурою даних 'система множин, що не перетинаються' за O(M log N)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/mst_kruskal_with_dsu.md)
+- [x] [Мінімальна каркасне дерево. Алгоритм Крускала за O(M log N + N<sup>2</sup>)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/mst_kruskal.md)
+- [x] [Мінімальна каркасне дерево. Алгоритм Крускала зі структурою даних 'система множин, що не перетинаються' за O(M log N)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/mst_kruskal_with_dsu.md)
 - [ ] [Матрична теорема Кірхгофа. Знаходження кількості каркасних дерев за O(N<sup>3</sup>)](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/kirchhoff_theorem.md)
 - [ ] [Код Прюфера. Формула Келі. Кількість способів зробити граф зв'язним](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/prufer_code_cayley_formula.md)
 
