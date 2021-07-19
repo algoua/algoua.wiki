@@ -201,7 +201,7 @@
 
 ## Комбінаторика
 
-- [ ] [Біноміальні коефіцієнти](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/binomial_coeff.md)
+- [x] [Біноміальні коефіцієнти](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/binomial_coeff.md)
 - [ ] [Числа Каталана](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/catalan_numbers.md)
 - [ ] [Намиста](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/necklace_colouring.md)
 - [ ] [Розміщення слонів на шаховій дошці](https://github.com/algoua/algoua/blob/emaxx/formatted_md/translated/bishops_arrangement.md)
