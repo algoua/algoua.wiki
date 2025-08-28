@@ -154,7 +154,7 @@
 ## Стрічки
 
 - [ ] [Z-функція стрічки та її обчислення за O(N)](https://github.com/algoua/algoua/blob/emaxx/gpt_corrected_md/z_function.md)
-- [ ] [Префікс-функція, її обчислення та застосування. Алгоритм Кнута-Морріса-Пратта](https://github.com/algoua/algoua/blob/emaxx/gpt_corrected_md/prefix_function.md)
+- [x] [Префікс-функція, її обчислення та застосування. Алгоритм Кнута-Морріса-Пратта](https://github.com/algoua/algoua/blob/emaxx/gpt_corrected_md/prefix_function.md)
 - [ ] [Алгоритми хешування у задачах на стрічки](https://github.com/algoua/algoua/blob/emaxx/gpt_corrected_md/string_hashes.md)
 - [ ] [Алгоритм Рабіна-Карпа пошуку підстрічки в стрічці за O(N)](https://github.com/algoua/algoua/blob/emaxx/gpt_corrected_md/rabin_karp.md)
 - [ ] [Розбір виразів за O(N). Зворотня польська нотація](https://github.com/algoua/algoua/blob/emaxx/gpt_corrected_md/expressions_parsing.md)
